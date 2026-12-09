@@ -1,0 +1,25 @@
+RsHosts
+Copyright 2026 RsHosts contributors
+
+This product is an independent Rust rewrite inspired by and interoperable with:
+
+  SwitchHosts
+  https://github.com/oldj/SwitchHosts
+  Copyright oldj and SwitchHosts contributors
+  Licensed under the Apache License, Version 2.0
+
+The Apache License 2.0 text is sourced from the upstream SwitchHosts project.
+Core behavior such as managed-section markers, hosts selection semantics, and
+backup compatibility follows the upstream project and remains subject to the
+same license terms. The RsHosts application icon is an original asset created
+for this project.
+
+The visual language, Fluent colour roles and component hierarchy were informed
+by Argus (https://github.com/Ray-lea/Argus), which uses gpui-kit. This project
+does not include Argus source code; its interface remains an original egui
+implementation.
+
+egui-phosphor is used for interface icons under its upstream
+MIT OR Apache-2.0 license:
+https://github.com/amPerl/egui-phosphor
+
