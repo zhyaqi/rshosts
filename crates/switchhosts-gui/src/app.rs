@@ -2351,8 +2351,16 @@ impl SwitchHostsApp {
                             )
                             .wrap(),
                         );
+                        ui.add_space(3.0);
                         ui.hyperlink_to(
-                            format!("{}  打开上游项目", theme::icons::ARROW_UP_RIGHT),
+                            format!(
+                                "{}  本项目地址：github.com/zhyaqi/rshosts",
+                                theme::icons::GITHUB_LOGO
+                            ),
+                            "https://github.com/zhyaqi/rshosts",
+                        );
+                        ui.hyperlink_to(
+                            format!("{}  上游项目：oldj/SwitchHosts", theme::icons::ARROW_UP_RIGHT),
                             "https://github.com/oldj/SwitchHosts",
                         );
                     });
